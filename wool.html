@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Acrylic Wool — SBG Crochet World</title>
+  <meta name="description" content="Browse our premium acrylic wool, cotton yarn, velvet chenille and knitting supplies. High-quality vibrant yarn bundles from SBG Crochet World, Coimbatore.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Sacramento&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="wool-page">
+
+  <nav>
+    <div class="nav-logo"><a href="index.html">SBG <span>Crochet World</span></a></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="wool.html" class="nav-active">Acrylic Wool</a>
+      <a href="index.html#process">Custom Orders</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px;">
+      <a href="javascript:void(0)" class="nav-cart-btn" id="cartToggleBtn">
+        🛒 Basket <span class="cart-badge" id="cartCount">0</span>
+      </a>
+      <button class="nav-toggle" id="navToggleBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero-banner page-hero-wool">
+    <div class="page-hero-inner">
+      <span class="eyebrow">Yarn Store</span>
+      <h1>Premium Acrylic Wool</h1>
+      <p>High-quality, vibrant, and soft acrylic wool yarn bundles for custom creations or personal knitting projects.</p>
+      <a href="index.html#contact" class="btn btn-primary">💬 Bulk Order Enquiry</a>
+    </div>
+  </section>
+
+  <section class="shop-section" id="wool-shop" style="background: var(--cream);">
+    <!-- Shop Controller Bar -->
+    <div class="shop-controls-bar">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="woolSearchInput" class="shop-search-input" placeholder="Search premium wool colors...">
+      </div>
+      <div class="shop-category-filters" id="woolCategoryFilters">
+        <button type="button" class="filter-pill active" data-category="all">All Materials</button>
+        <button type="button" class="filter-pill" data-category="acrylic">Acrylic Wool</button>
+        <button type="button" class="filter-pill" data-category="cotton">Cotton Wool</button>
+        <button type="button" class="filter-pill" data-category="velvet_chenille">Velvet &amp; Chenille</button>
+        <button type="button" class="filter-pill" data-category="multicolor">Multicolor Yarn</button>
+        <button type="button" class="filter-pill" data-category="knitting_crochet">Knitting &amp; Crochet</button>
+      </div>
+      <div class="sort-wrapper">
+        <label for="woolSortSelect">Sort:</label>
+        <select id="woolSortSelect" class="shop-sort-select">
+          <option value="popularity">Popular Colors</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="product-grid" id="woolGrid">
+      <!-- Populated dynamically by JS -->
+    </div>
+
+    <div class="load-more-wrapper">
+      <button class="btn btn-secondary load-more-btn" id="loadMoreWoolsBtn">Show More Premium Colors 🧶</button>
+    </div>
+  </section>
+
+  <!-- Cross-shop link -->
+  <section class="cross-shop-banner" style="background: var(--cream-light);">
+    <div class="cross-shop-inner">
+      <span class="eyebrow">Also Available</span>
+      <h2>🧸 Handmade Crochet Toys</h2>
+      <p>Browse our curated collection of amigurumi animals, baby rattles, keychains, and custom portrait dolls.</p>
+      <a href="shop.html" class="btn btn-primary">Browse Toy Collection →</a>
+    </div>
+  </section>
+
+  <section class="cta-strip" id="contact">
+    <h2>Ready for a piece made just for you?</h2>
+    <p>Message us your idea and we'll start looping it into yarn.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-light" href="https://wa.me/9597667075" target="_blank">💬 WhatsApp Us</a>
+      <a class="btn btn-outline" href="https://instagram.com/sbg.crochetworld" target="_blank">📷 Follow on Instagram</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="nav-logo">SBG Crochet World</span>
+        <p>Handmade with love, made for you. Custom crochet toys looped one stitch at a time.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Amigurumi Animals</a></li>
+          <li><a href="wool.html">Acrylic Wool</a></li>
+          <li><a href="shop.html">Baby &amp; Nursery Toys</a></li>
+          <li><a href="shop.html">Bag Charms &amp; Keychains</a></li>
+          <li><a href="shop.html">Custom Portrait Dolls</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="index.html#process">Custom Orders</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#contact">Care Instructions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a href="tel:+919597667075">📞 +91 9597667075</a></li>
+          <li><a href="https://instagram.com/sbg.crochetworld" target="_blank">📷 sbg.crochetworld</a></li>
+          <li><a href="https://wa.me/919597667075" target="_blank">💬 +91 9597667075</a></li>
+          <li><a href="index.html#contact">❤ Custom orders welcome</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SBG Crochet World. All toys handmade to order.</span>
+      <span>Made with ❤ and a crochet hook in Coimbatore</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Basket</h2>
+      <button class="close-cart-btn" id="closeCartBtn">&times;</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal:</span>
+        <span class="cart-total-price" id="cartSubtotal">₹0</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">💳 Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- Checkout Modal Overlay -->
+  <div class="checkout-overlay" id="checkoutOverlay"></div>
+  <div class="checkout-modal" id="checkoutModal">
+    <button class="close-checkout-btn" id="closeCheckoutBtn">&times;</button>
+    <div class="checkout-container">
+      <div class="checkout-left">
+        <div class="checkout-step active" id="stepDetails">
+          <h2>Shipping Information</h2>
+          <p class="step-desc">Where should we deliver your yarn bundles?</p>
+          <form id="shippingForm" class="checkout-form">
+            <div class="form-group">
+              <label for="shippingName">Full Name</label>
+              <input type="text" id="shippingName" placeholder="Your full name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="shippingPhone">WhatsApp Phone Number</label>
+                <input type="tel" id="shippingPhone" placeholder="10-digit number" pattern="[0-9]{10}" required>
+              </div>
+              <div class="form-group">
+                <label for="shippingPincode">Pincode</label>
+                <input type="text" id="shippingPincode" placeholder="6-digit pincode" pattern="[0-9]{6}" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="shippingAddress">Delivery Address</label>
+              <textarea id="shippingAddress" rows="3" placeholder="Flat/House No., Street, Area" required></textarea>
+            </div>
+            <button type="submit" class="btn-checkout-next">Continue to Payment →</button>
+          </form>
+        </div>
+        <div class="checkout-step" id="stepPayment">
+          <button type="button" class="back-btn" id="backToDetailsBtn">← Edit Shipping Details</button>
+          <h2>Choose Payment Method</h2>
+          <div class="payment-methods-selector">
+            <label class="payment-method-option active" data-method="card">
+              <input type="radio" name="paymentMethod" value="card" checked>
+              <span class="method-icon">💳</span><span class="method-title">Credit Card</span>
+            </label>
+            <label class="payment-method-option" data-method="upi">
+              <input type="radio" name="paymentMethod" value="upi">
+              <span class="method-icon">📱</span><span class="method-title">UPI Pay</span>
+            </label>
+            <label class="payment-method-option" data-method="bank">
+              <input type="radio" name="paymentMethod" value="bank">
+              <span class="method-icon">🏦</span><span class="method-title">Bank Transfer</span>
+            </label>
+            <label class="payment-method-option" data-method="cod">
+              <input type="radio" name="paymentMethod" value="cod">
+              <span class="method-icon">💬</span><span class="method-title">WhatsApp COD</span>
+            </label>
+          </div>
+          <div class="payment-panel active" id="panelCard">
+            <div class="credit-card-wrapper">
+              <div class="credit-card" id="creditCard">
+                <div class="card-face card-front">
+                  <div class="card-chip-row">
+                    <div class="card-chip"></div>
+                    <div class="card-brand" id="cardBrandLogo">VISA</div>
+                  </div>
+                  <div class="card-num-display" id="cardNumDisplay">•••• •••• •••• ••••</div>
+                  <div class="card-info-row">
+                    <div class="card-label-val">
+                      <span class="card-label">CARD HOLDER</span>
+                      <span class="card-value" id="cardHolderDisplay">YOUR NAME</span>
+                    </div>
+                    <div class="card-label-val">
+                      <span class="card-label">EXPIRES</span>
+                      <span class="card-value" id="cardExpiryDisplay">MM/YY</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-face card-back">
+                  <div class="card-magnetic-strip"></div>
+                  <div class="card-signature-cvv">
+                    <div class="card-signature"></div>
+                    <div class="card-cvv-box">
+                      <span class="card-label">CVV</span>
+                      <span class="card-value-cvv" id="cardCvvDisplay">•••</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <form id="cardForm" class="checkout-form">
+              <div class="form-group">
+                <label for="cardNumInput">Card Number</label>
+                <input type="text" id="cardNumInput" placeholder="4000 1234 5678 9010" maxlength="19" required>
+              </div>
+              <div class="form-group">
+                <label for="cardHolderInput">Cardholder Name</label>
+                <input type="text" id="cardHolderInput" placeholder="Name on card" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cardExpiryInput">Expiry Date</label>
+                  <input type="text" id="cardExpiryInput" placeholder="MM/YY" maxlength="5" required>
+                </div>
+                <div class="form-group">
+                  <label for="cardCvvInput">CVV</label>
+                  <input type="password" id="cardCvvInput" placeholder="123" maxlength="3" required>
+                </div>
+              </div>
+              <button type="submit" class="btn-checkout-pay">Pay &amp; Place Order</button>
+            </form>
+          </div>
+          <div class="payment-panel" id="panelUpi">
+            <div class="upi-simulator">
+              <div class="qr-code-wrapper">
+                <div class="qr-code-box">
+                  <div class="qr-corner qr-top-left"></div>
+                  <div class="qr-corner qr-top-right"></div>
+                  <div class="qr-corner qr-bottom-left"></div>
+                  <div class="qr-scanner-line"></div>
+                  <div class="qr-dots">
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="qr-logo">UPI</div>
+                </div>
+                <div class="payment-receiver-details">
+                  <div class="receiver-field">Payee: <strong>SBG Crochet World</strong></div>
+                  <div class="receiver-field">UPI ID: <strong>sbg.crochetworld@okhdfcbank</strong></div>
+                </div>
+                <p class="qr-instruction">Scan this QR code with any UPI app to pay</p>
+                <div class="qr-timer" id="qrTimer">Scan within 05:00</div>
+              </div>
+              <div class="divider-text"><span>OR SELECT UPI APP</span></div>
+              <div class="upi-apps-container">
+                <div class="upi-app-selector">
+                  <button type="button" class="upi-app-btn" id="upiAppGpay" data-app="gpay">
+                    <span class="upi-app-icon gpay">G</span><span class="upi-app-name">Google Pay</span>
+                  </button>
+                  <button type="button" class="upi-app-btn" id="upiAppPhonepe" data-app="phonepe">
+                    <span class="upi-app-icon phonepe">P</span><span class="upi-app-name">PhonePe</span>
+                  </button>
+                  <button type="button" class="upi-app-btn" id="upiAppPaytm" data-app="paytm">
+                    <span class="upi-app-icon paytm">Py</span><span class="upi-app-name">Paytm</span>
+                  </button>
+                </div>
+                <button type="button" class="btn-checkout-pay btn-direct-upi-pay" id="btnDirectUpiPay" style="display: none;">Pay Directly via Google Pay</button>
+              </div>
+              <div class="divider-text"><span>OR ENTER UPI ID MANUALLY</span></div>
+              <form id="upiForm" class="checkout-form">
+                <div class="form-group">
+                  <label for="upiIdInput">UPI ID</label>
+                  <div class="upi-input-wrapper">
+                    <input type="text" id="upiIdInput" placeholder="username@okhdfcbank" required>
+                    <button type="button" class="btn-verify-upi" id="btnVerifyUpi">Verify</button>
+                  </div>
+                  <span class="upi-status-msg" id="upiStatusMsg"></span>
+                </div>
+                <button type="submit" class="btn-checkout-pay" id="btnUpiPay">Verify &amp; Place Order</button>
+              </form>
+            </div>
+          </div>
+          <div class="payment-panel" id="panelBank">
+            <div class="bank-transfer-info">
+              <div class="payment-receiver-details-box">
+                <div class="receiver-header">🏦 Payment Receiver Bank Details</div>
+                <div class="receiver-row"><span class="receiver-key">Account Holder</span><span class="receiver-val">SBG Crochet World</span></div>
+                <div class="receiver-row"><span class="receiver-key">Bank Name</span><span class="receiver-val">HDFC Bank</span></div>
+                <div class="receiver-row"><span class="receiver-key">Account Number</span><span class="receiver-val">50200087654321</span></div>
+                <div class="receiver-row"><span class="receiver-key">IFSC Code</span><span class="receiver-val">HDFC0001234</span></div>
+                <div class="receiver-row"><span class="receiver-key">Branch</span><span class="receiver-val">Coimbatore</span></div>
+              </div>
+              <p class="bank-instruction">Please transfer the total order amount to the bank details above. Once completed, confirm below.</p>
+              <button type="button" class="btn-checkout-pay" id="btnBankSubmit">Confirm Bank Transfer</button>
+            </div>
+          </div>
+          <div class="payment-panel" id="panelCod">
+            <div class="cod-panel-info">
+              <div class="cod-badge">💬 Direct WhatsApp Checkout</div>
+              <p>Place your order directly via WhatsApp. Payment can be completed post-dispatch via UPI or Cash on Delivery (COD).</p>
+              <button type="button" class="btn-checkout-pay" id="btnCodSubmit">Confirm &amp; Checkout via WhatsApp</button>
+            </div>
+          </div>
+        </div>
+        <div class="checkout-step" id="stepProcessing">
+          <div class="checkout-loader-wrapper">
+            <div class="yarn-loader">
+              <div class="yarn-ball-loader">🧶</div>
+              <div class="crochet-hook-loader">🥢</div>
+            </div>
+            <h3>Processing Secure Payment...</h3>
+            <p>Please do not refresh this page or close the browser.</p>
+          </div>
+        </div>
+        <div class="checkout-step" id="stepSuccess">
+          <div class="checkout-success-wrapper">
+            <div class="success-checkmark">
+              <div class="check-icon">
+                <span class="icon-line line-tip"></span>
+                <span class="icon-line line-long"></span>
+                <div class="icon-circle"></div>
+                <div class="icon-fix"></div>
+              </div>
+            </div>
+            <h2>Order Placed Successfully!</h2>
+            <p class="success-order-id">Order Reference: <strong id="successOrderId">SBG-12345</strong></p>
+            <p class="success-message">Thank you! Click below to message us your order receipt.</p>
+            <button type="button" class="btn-success-whatsapp" id="btnSuccessWhatsapp">💬 Share Order Receipt on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+      <div class="checkout-right">
+        <h3>Order Summary</h3>
+        <div class="checkout-summary-items" id="checkoutSummaryItems"></div>
+        <div class="checkout-summary-pricing">
+          <div class="summary-price-row"><span>Subtotal</span><span id="summarySubtotal">₹0</span></div>
+          <div class="summary-price-row"><span>Shipping</span><span id="summaryShipping">₹50</span></div>
+          <div class="summary-price-row total-row"><span>Total</span><span id="summaryTotal">₹0</span></div>
+        </div>
+        <div class="payment-security-badge"><span>🔒 SSL 256-bit Secure Connection</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
